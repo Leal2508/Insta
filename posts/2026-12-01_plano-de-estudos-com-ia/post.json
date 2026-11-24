@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-01_plano-de-estudos-com-ia",
+  "date": "2026-12-01",
+  "time": "19:00",
+  "format": "carousel",
+  "pillar": "Educação",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Educação",
+      "title": "Estude melhor com IA em *5 passos*",
+      "sub": "Plano de estudos com prompt pronto"
+    },
+    {
+      "type": "step",
+      "number": "01",
+      "title": "Defina *objetivo e prazo*",
+      "body": "Quanto mais claro o objetivo, melhor o plano. Informe o tema, o prazo, o tempo disponível por dia e o seu nível atual.",
+      "callout": "Ex.: quero aprender *[tema]* em *[8 semanas]*, estudando *[30 min]* por dia. Nível: iniciante."
+    },
+    {
+      "type": "step",
+      "number": "02",
+      "title": "Peça o *mapa do assunto*",
+      "body": "Peça os tópicos em ordem, do básico ao avançado, e o que precisa ser aprendido antes de quê.",
+      "callout": "Peça também: o que é *essencial* e o que pode ficar para depois."
+    },
+    {
+      "type": "step",
+      "number": "03",
+      "title": "Estude e *depois teste*",
+      "body": "Feche o material e responda de memória. Peça à IA perguntas sem mostrar as respostas.",
+      "callout": "Tentar lembrar é uma das técnicas de estudo com *mais evidência científica*."
+    },
+    {
+      "type": "step",
+      "number": "04",
+      "title": "Programe as *revisões*",
+      "body": "Reveja o conteúdo em intervalos crescentes. Um exemplo: depois de 1, 3, 7 e 14 dias.",
+      "callout": "Peça à IA um *calendário de revisão* com as datas já marcadas."
+    },
+    {
+      "type": "step",
+      "number": "05",
+      "title": "Corrija e *confira*",
+      "body": "Cole suas respostas e peça que a IA aponte as lacunas. Para fatos importantes, confirme em fontes confiáveis: a IA pode errar."
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt pronto",
+      "title": "Tudo em *um só prompt*",
+      "text": "Quero aprender [tema] em [prazo], estudando [tempo por dia]. Meu nível hoje: [iniciante].\n\n1) Liste os tópicos em ordem, do básico ao avançado.\n2) Monte um cronograma semanal.\n3) Ao fim de cada tópico, faça 5 perguntas sem mostrar as respostas.\n4) Depois, corrija minhas respostas e aponte lacunas.\n5) Sugira revisões em 1, 3, 7 e 14 dias.",
+      "note": "Prompt completo também na legenda."
+    },
+    {
+      "type": "cta",
+      "title": "Quer *dominar* a IA do zero?",
+      "sub": "Montei um guia completo sobre influenciadores virtuais e vídeos UGC com IA.",
+      "promo": "Guia completo: 17 módulos e 75 páginas. Link na bio."
+    }
+  ],
+  "caption": "Estudar com IA não é pedir a resposta pronta. É montar um plano, testar o que você aprendeu e revisar no tempo certo. 🎓\n\nOs 5 passos do carrossel:\n1️⃣ Defina objetivo e prazo\n2️⃣ Peça o mapa do assunto\n3️⃣ Estude e depois teste\n4️⃣ Programe as revisões\n5️⃣ Corrija e confira\n\n👇 PROMPT (copie e complete os campos entre colchetes):\n\nQuero aprender [tema] em [prazo], estudando [tempo por dia]. Meu nível hoje: [iniciante].\n\n1) Liste os tópicos em ordem, do básico ao avançado.\n2) Monte um cronograma semanal.\n3) Ao fim de cada tópico, faça 5 perguntas sem mostrar as respostas.\n4) Depois, corrija minhas respostas e aponte lacunas.\n5) Sugira revisões em 1, 3, 7 e 14 dias.\n\n⚠️ A IA pode errar. Para fatos importantes, confirme em fontes confiáveis.\n\n📌 Salve para o seu próximo plano de estudos.\n🔁 Mande para quem está estudando agora.\n\n#educacao #estudos #inteligenciaartificial #ia #aprendizado #prompts #produtividade",
+  "ai_generated": false
+}

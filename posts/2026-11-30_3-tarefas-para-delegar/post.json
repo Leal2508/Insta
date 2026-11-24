@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-30_3-tarefas-para-delegar",
+  "date": "2026-11-30",
+  "time": "19:00",
+  "format": "reel",
+  "pillar": "Empreendedorismo",
+  "status": "aguardando_video",
+  "video": "reel.mp4",
+  "cover": "slides/cover_reel.jpg",
+  "slides": [
+    {
+      "type": "reelcover",
+      "kicker": "Empreendedorismo",
+      "title": "3 tarefas para *delegar à IA* hoje",
+      "sub": "Salve para testar"
+    }
+  ],
+  "script": {
+    "duracao": "30 a 40 segundos, vertical 9:16, você olhando para a câmera, luz de frente, camisa clara",
+    "falas": [
+      {
+        "tempo": "0-3s",
+        "fala": "Se você é empreendedor e ainda faz essas 3 tarefas sozinho, presta atenção.",
+        "texto_na_tela": "3 tarefas para delegar à IA"
+      },
+      {
+        "tempo": "3-12s",
+        "fala": "Primeira: o primeiro rascunho de qualquer texto. Legenda, e-mail, proposta. A IA escreve a primeira versão, você revisa e ajusta.",
+        "texto_na_tela": "1. Primeiro rascunho"
+      },
+      {
+        "tempo": "12-22s",
+        "fala": "Segunda: resumo de reunião e de documento longo. Cole o texto e peça os pontos de ação, com responsável e prazo.",
+        "texto_na_tela": "2. Resumos e pontos de ação"
+      },
+      {
+        "tempo": "22-32s",
+        "fala": "Terceira: respostas para clientes. Monte um banco com as dez perguntas mais comuns e peça para a IA adaptar o tom de cada resposta.",
+        "texto_na_tela": "3. Respostas para clientes"
+      },
+      {
+        "tempo": "32-38s",
+        "fala": "Qual dessas você vai testar primeiro? Comenta aqui e salva o vídeo pra não esquecer.",
+        "texto_na_tela": "Qual você testa primeiro?"
+      }
+    ],
+    "dicas": [
+      "Leia o roteiro em um papel ao lado da lente, sem falar rápido demais.",
+      "Grave em 3 takes curtos e corte as pausas na edição.",
+      "Legendas automáticas ligadas e conferidas antes de publicar.",
+      "Música baixa, em volume bem abaixo da sua voz."
+    ]
+  },
+  "caption": "3 tarefas que você pode delegar à IA ainda hoje, sem complicar:\n\n1️⃣ Primeiro rascunho de textos (legenda, e-mail, proposta)\n2️⃣ Resumo de reuniões e documentos, com pontos de ação\n3️⃣ Banco de respostas para as perguntas mais comuns dos clientes\n\nA IA faz a primeira versão. Você revisa, ajusta e assina embaixo. ✅\n\n💬 Qual dessas você vai testar primeiro?\n📌 Salve para não esquecer.\n\n#empreendedorismo #inteligenciaartificial #ia #produtividade #negocios #reels",
+  "ai_generated": false
+}

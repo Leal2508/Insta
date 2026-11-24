@@ -1,0 +1,58 @@
+{
+  "id": "2026-11-25_5-erros-de-prompt",
+  "date": "2026-11-25",
+  "time": "19:00",
+  "format": "carousel",
+  "pillar": "Prompts",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Prompts",
+      "title": "5 erros que deixam a resposta da IA *genérica*",
+      "sub": "E como corrigir cada um em menos de um minuto"
+    },
+    {
+      "type": "compare",
+      "kicker": "Erro 1",
+      "title": "Pedir *sem contexto*",
+      "bad": "“Escreva um post sobre café.”",
+      "good": "“Sou dono de uma cafeteria de bairro. Escreva um post para Instagram convidando os moradores para a degustação de sábado.”"
+    },
+    {
+      "type": "compare",
+      "kicker": "Erro 2",
+      "title": "Não definir o *formato*",
+      "bad": "“Me ajude com meu plano de negócios.”",
+      "good": "“Monte meu plano de negócios em 6 tópicos, com 2 frases cada, em formato de tabela.”"
+    },
+    {
+      "type": "compare",
+      "kicker": "Erro 3",
+      "title": "Não mostrar o *seu estilo*",
+      "bad": "“Escreva do meu jeito.”",
+      "good": "“Aqui estão 2 textos meus: [cole]. Escreva o novo texto com o mesmo tom, tamanho e vocabulário.”"
+    },
+    {
+      "type": "compare",
+      "kicker": "Erro 4",
+      "title": "Aceitar a *primeira resposta*",
+      "bad": "Copiar o primeiro rascunho e publicar.",
+      "good": "“Melhore: deixe mais direto, corte um terço do texto e troque os termos técnicos por palavras simples.”",
+      "bad_label": "Em vez de"
+    },
+    {
+      "type": "compare",
+      "kicker": "Erro 5",
+      "title": "Não deixar a IA *perguntar*",
+      "bad": "“Crie uma estratégia de vendas para mim.”",
+      "good": "“Antes de responder, me faça até 5 perguntas para entender meu negócio. Depois crie a estratégia.”"
+    },
+    {
+      "type": "cta",
+      "title": "Qual erro você *mais comete?*",
+      "sub": "Comenta o número. E salve este post para consultar na hora de escrever o próximo prompt."
+    }
+  ],
+  "caption": "Se a resposta da IA saiu genérica, quase sempre o problema não é a ferramenta. É o pedido. 👇\n\nNeste carrossel estão 5 erros comuns ao escrever prompts e como corrigir cada um:\n\n1️⃣ Pedir sem contexto\n2️⃣ Não definir o formato\n3️⃣ Não mostrar o seu estilo\n4️⃣ Aceitar a primeira resposta\n5️⃣ Não deixar a IA fazer perguntas\n\n📌 Salve este post para consultar na hora de escrever o próximo prompt.\n💬 Qual desses erros você mais comete? Comenta o número.\n\n#prompts #inteligenciaartificial #ia #produtividade #empreendedorismo #chatgpt",
+  "ai_generated": false
+}

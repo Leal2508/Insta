@@ -1,0 +1,16 @@
+{
+  "name": "Felipe Leal | Soluções com IA",
+  "handle": "@felipeleal_ia",
+  "rule_60_30_10": {
+    "60_fundo": {"navy": "#0B1220", "navy_surface": "#131C31"},
+    "30_apoio": {"offwhite": "#F3F0E8", "muted": "#AEB8CC"},
+    "10_destaque": {"amber": "#F5A623"}
+  },
+  "usage": [
+    "Fundo (60%): azul-noite em todos os slides, nunca outra cor de fundo.",
+    "Apoio (30%): off-white para títulos, textos e cartões; cinza-azulado para texto secundário.",
+    "Destaque (10%): âmbar só em 1 a 2 elementos por slide (palavra-chave, número, ícone, botão)."
+  ],
+  "fonts": {"headline": "Poppins Bold", "body": "Inter", "code": "DejaVu Sans Mono"},
+  "sizes": {"feed": [1080, 1350], "reel": [1080, 1920]}
+}

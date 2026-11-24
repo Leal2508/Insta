@@ -1,0 +1,56 @@
+{
+  "id": "2026-11-26_testar-ideia-de-negocio",
+  "date": "2026-11-26",
+  "time": "19:00",
+  "format": "carousel",
+  "pillar": "Empreendedorismo",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Empreendedorismo",
+      "title": "Teste sua ideia de negócio *antes* de gastar dinheiro",
+      "sub": "Um prompt pronto e o que fazer com a resposta"
+    },
+    {
+      "type": "list",
+      "kicker": "Como funciona",
+      "title": "3 passos *simples*",
+      "items": [
+        "Descreva sua ideia, o público e o preço em poucas linhas",
+        "Cole o prompt e leia a resposta com olhar crítico",
+        "Escolha a suposição mais arriscada e transforme em teste"
+      ]
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt pronto",
+      "title": "Copie, cole e *complete*",
+      "text": "Aja como um consultor crítico de negócios.\nMinha ideia: [descreva em 2 frases].\nPúblico: [quem compraria].\nPreço pretendido: [valor].\n\n1) Liste as 5 suposições que precisam ser verdadeiras para dar certo.\n2) Aponte os 3 maiores riscos.\n3) Diga que alternativas o cliente já usa hoje.\n4) Sugira 3 testes baratos para fazer esta semana.\n\nSeja direto. Não me elogie sem motivo.",
+      "note": "Prompt completo também na legenda."
+    },
+    {
+      "type": "step",
+      "number": "01",
+      "title": "Comece pela suposição *mais arriscada*",
+      "body": "Se ela estiver errada, o negócio inteiro cai. Teste esta primeiro, antes de investir em logo, site ou estoque.",
+      "callout": "A IA levanta hipóteses. *Clientes reais* geram evidências."
+    },
+    {
+      "type": "list",
+      "kicker": "Testes",
+      "title": "3 formas *baratas* de testar",
+      "items": [
+        "Converse com 5 possíveis clientes e pergunte como resolvem o problema hoje",
+        "Crie uma lista de espera ou uma pré-venda simples",
+        "Faça uma oferta pequena e veja quem responde"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Qual ideia você vai *testar primeiro?*",
+      "sub": "Conta nos comentários. E salve este post para usar na próxima ideia."
+    }
+  ],
+  "caption": "Antes de gastar dinheiro com uma ideia de negócio, vale fazer um teste crítico. A IA ajuda a achar furos no plano, mas quem confirma a demanda é o cliente.\n\nNeste carrossel: um prompt pronto + o que fazer com a resposta.\n\n👇 PROMPT (copie e complete os campos entre colchetes):\n\nAja como um consultor crítico de negócios.\nMinha ideia: [descreva em 2 frases].\nPúblico: [quem compraria].\nPreço pretendido: [valor].\n\n1) Liste as 5 suposições que precisam ser verdadeiras para dar certo.\n2) Aponte os 3 maiores riscos.\n3) Diga que alternativas o cliente já usa hoje.\n4) Sugira 3 testes baratos para fazer esta semana.\n\nSeja direto. Não me elogie sem motivo.\n\n💡 Dica: comece pela suposição mais arriscada e teste com conversas reais.\n\n📌 Salve para usar na próxima ideia.\n🔁 Envie para quem está pensando em abrir um negócio.\n\n#empreendedorismo #negocios #ideiadenegocio #inteligenciaartificial #prompts #ia #startup",
+  "ai_generated": false
+}

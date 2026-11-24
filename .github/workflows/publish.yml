@@ -1,0 +1,59 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "0 22 * * 1-5"   # 19h em Brasília (UTC-3), de segunda a sexta
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Só simular (não publica nada)"
+        type: boolean
+        default: true
+      only:
+        description: "ID de um post específico (opcional, ignora a data)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Conferir os posts
+        run: |
+          pip install pillow
+          python tools/check.py
+
+      - name: Publicar
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_API_BASE: ${{ vars.IG_API_BASE }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+          PUBLISH_ONLY: ${{ inputs.only }}
+        run: python publisher/publish.py
+
+      - name: Salvar o que já foi publicado
+        if: always()
+        run: |
+          git config user.name "publicador-instagram"
+          git config user.email "publicador-instagram@users.noreply.github.com"
+          git add state/published.json
+          if ! git diff --cached --quiet; then
+            git commit -m "estado: posts publicados"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi
