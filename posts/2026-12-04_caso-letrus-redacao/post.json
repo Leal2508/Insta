@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04_caso-letrus-redacao",
+  "date": "2026-12-04",
+  "time": "19:00",
+  "format": "image",
+  "pillar": "Casos",
+  "slides": [
+    {
+      "type": "quote",
+      "kicker": "Caso real",
+      "title": "O que um estudo mediu ao dar *feedback de IA* em redações de treino",
+      "prompt": "ES, 2019: 5 redações de treino estilo Enem com feedback de IA. J-PAL: cerca de 17 pontos de 1.000 no exame de ingresso (média do estudo). Lição: peça feedback de estrutura e argumentos, não nota. A IA pode errar: o professor avalia.",
+      "prompt_label": "Letrus + J-PAL"
+    }
+  ],
+  "caption": "Um estudo no Espírito Santo testou feedback de IA em redações de treino. Veja o que ele mediu. 📝\n\nO que foi feito: em 2019, 178 escolas públicas do ES (cerca de 12.000 alunos) participaram de um piloto. Os alunos escreveram 5 redações de treino estilo Enem na plataforma Letrus e receberam feedback instantâneo gerado por IA sobre estilo e sintaxe.\n\nO que o estudo mediu: aumento de cerca de 0,09 desvio-padrão na nota do exame de ingresso, equivalente a 17 pontos de 1.000. A versão só com IA teve efeito parecido com a de IA + feedback humano.\n\nCuidado com a leitura: foi um piloto de 2019 e o resultado é a média do estudo. Não garante o mesmo para cada aluno. A IA também pode errar, e quem avalia o seu texto continua sendo o professor.\n\nComo aplicar hoje: escolha 1 redação sua e peça feedback, não nota. Copie:\n\nVocê é um professor de redação. Leia o texto abaixo, escrito para [prova ou tema, ex.: Enem]. Não dê nota. Aponte: 1) se a tese está clara; 2) se cada argumento tem exemplo ou dado que o sustente; 3) se a estrutura (introdução, desenvolvimento, conclusão) está organizada; 4) 3 trechos que posso melhorar, explicando o porquê. Depois me faça 2 perguntas para eu reescrever o pior parágrafo. Meu texto: [cole aqui]\n\nReescreva por conta própria e leve a versão final ao seu professor.\n\nFonte: J-PAL, estudo de caso Letrus, atualizado em agosto de 2024: https://www.povertyactionlab.org/case-study/artificial-intelligence-strengthen-high-school-students-writing-skills\n\n💬 Você já pediu feedback de IA sobre um texto seu? Conta nos comentários o que achou.\n\n📌 Salve para o próximo treino de redação.\n\n#redacao #enem #educacao #inteligenciaartificial #ia #estudos #prompts",
+  "ai_generated": false
+}

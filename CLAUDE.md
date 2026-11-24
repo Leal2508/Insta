@@ -14,8 +14,10 @@ Projeto: conteúdo diário de @felipeleal_ia (Felipe Leal | Soluções com IA) s
 
 - Útil de verdade: cada post ensina algo aplicável no mesmo dia. Prompts completos vão **na legenda** (imagem não se copia).
 - **Casos reais** só com fonte confirmada na hora (busca na web). Nunca invente número, empresa ou estudo.
+- **Atualidade (decisão do Felipe, 24/11/2026):** estudos, dados e casos novos devem ser de **2026**, com **previsões e projeções para 2027** quando houver fonte. Fonte mais antiga só como contexto, e dita com a data (o caso Letrus de 2019 foi a exceção aprovada). Em toda legenda, cite ano e fonte.
 - Nada de promessa de ganho ("fature X", "renda garantida").
 - Oferta do ebook: no máximo 1 em cada 5 posts, no último slide ou em um "P.S." na legenda. Sem preço em imagem (preço muda). Preço de promoção só na legenda, e só se o Felipe confirmar que ainda vale.
+- **Promoções (decisão do Felipe, 24/11/2026):** posts de novembro podem manter o desconto da Black Friday. Em dezembro NÃO falar do desconto da Black Friday: a oferta de dezembro será uma **promoção de Natal com combo de 3 ebooks por um valor a definir**. Só mencionar o combo depois que o Felipe informar nome dos 3 ebooks, valor e prazo.
 - Lembrar, em posts de estudo, que a IA pode errar e os fatos importantes precisam de conferência.
 - Conteúdo com rosto/cena realista gerado por IA: `"ai_generated": true`.
 

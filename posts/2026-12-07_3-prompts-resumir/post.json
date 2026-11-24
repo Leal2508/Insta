@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-07_3-prompts-resumir",
+  "date": "2026-12-07",
+  "time": "19:00",
+  "format": "reel",
+  "pillar": "Empreendedorismo",
+  "status": "aguardando_video",
+  "video": "reel.mp4",
+  "cover": "slides/cover_reel.jpg",
+  "slides": [
+    {
+      "type": "reelcover",
+      "kicker": "Empreendedorismo",
+      "title": "3 prompts para resumir *reunião, PDF e e-mail*",
+      "sub": "Salve para usar hoje"
+    }
+  ],
+  "script": {
+    "duracao": "35 a 45 segundos, vertical 9:16, você olhando para a câmera, luz de frente, camisa clara",
+    "falas": [
+      {
+        "tempo": "0-5s",
+        "fala": "Pare de ler documento inteiro. Três prompts resumem reunião, PDF e e-mail.",
+        "texto_na_tela": "Pare de ler tudo"
+      },
+      {
+        "tempo": "5-15s",
+        "fala": "Reunião: cola a transcrição e pede cinco tópicos, as decisões e as tarefas com responsável e prazo. O que faltar vira “a definir”.",
+        "texto_na_tela": "1. Reunião: tópicos, decisões e tarefas"
+      },
+      {
+        "tempo": "15-24s",
+        "fala": "PDF: cola o texto e pede resumo em cinco linhas, os três pontos principais e o que você precisa decidir. Sem inventar nada.",
+        "texto_na_tela": "2. PDF: resumo, 3 pontos e decisão"
+      },
+      {
+        "tempo": "24-32s",
+        "fala": "E-mail: pede resumo em duas frases, o que esperam de você e uma resposta curta no tom que quiser.",
+        "texto_na_tela": "3. E-mail: resumo e resposta"
+      },
+      {
+        "tempo": "32-41s",
+        "fala": "A IA pode errar: confere números e prazos antes de agir. Os prompts completos estão na legenda. Salva o vídeo!",
+        "texto_na_tela": "Confira números e prazos | Prompts na legenda"
+      }
+    ],
+    "dicas": [
+      "Leia o roteiro em um papel ao lado da lente, sem falar rápido demais.",
+      "Fale com as suas palavras: o roteiro é um guia, não precisa ser decorado.",
+      "Se puder, mostre a tela do celular com um dos prompts em uso (sem dados reais de clientes).",
+      "Grave em takes curtos e corte as pausas na edição.",
+      "Legendas automáticas ligadas e conferidas antes de publicar.",
+      "Música baixa, em volume bem abaixo da sua voz."
+    ]
+  },
+  "caption": "Pare de ler documento inteiro. 3 prompts para resumir reunião, PDF e e-mail:\n\n1️⃣ REUNIÃO\nResuma esta reunião em até 5 tópicos. Depois liste as decisões tomadas e as tarefas, com responsável e prazo. Se faltar responsável ou prazo, escreva “a definir”.\n\nTexto da reunião: [cole a transcrição ou suas anotações]\n\n2️⃣ PDF\nLeia o texto abaixo e me dê: 1) um resumo em 5 linhas; 2) os 3 pontos mais importantes; 3) o que eu preciso fazer ou decidir. Use linguagem simples e não invente nada que não esteja no texto.\n\nTexto: [cole o PDF]\n\n3️⃣ E-MAIL\nResuma este e-mail em 2 frases e diga o que a pessoa espera de mim. Depois escreva uma resposta curta, no tom [cordial e direto], com os pontos [que quero responder].\n\nE-mail: [cole o e-mail]\n\n⚠️ A IA pode errar. Confira números, nomes e prazos no documento original. E não cole dados sigilosos de clientes em ferramentas de IA.\n\n📌 Salve para usar na próxima reunião.\n💬 Qual dos três você vai testar primeiro?\n\n#empreendedorismo #inteligenciaartificial #ia #produtividade #prompts #negocios #reels",
+  "ai_generated": false
+}

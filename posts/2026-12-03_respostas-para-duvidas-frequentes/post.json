@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-03_respostas-para-duvidas-frequentes",
+  "date": "2026-12-03",
+  "time": "19:00",
+  "format": "carousel",
+  "pillar": "Empreendedorismo",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Empreendedorismo",
+      "title": "5 respostas para dúvidas frequentes sem parecer *robô*",
+      "sub": "Cliente pergunta a mesma coisa várias vezes por dia"
+    },
+    {
+      "type": "compare",
+      "kicker": "Resposta 1",
+      "title": "Qual o *prazo*?",
+      "bad": "“Prazo conforme política da empresa.”",
+      "good": "“Seu pedido sai em [prazo] e costuma chegar em [X dias]. Quer que eu envie o código de rastreio?”",
+      "bad_label": "Soa robô",
+      "good_label": "Soa gente"
+    },
+    {
+      "type": "compare",
+      "kicker": "Resposta 2",
+      "title": "Tem *desconto*?",
+      "bad": "“Os valores são os da tabela.”",
+      "good": "“Consigo fazer por [valor]. Se levar [2 itens], posso ver uma condição.”",
+      "bad_label": "Soa robô",
+      "good_label": "Soa gente"
+    },
+    {
+      "type": "compare",
+      "kicker": "Resposta 3",
+      "title": "Posso *trocar*?",
+      "bad": "“Trocas conforme o regulamento.”",
+      "good": "“Pode, sim. Você tem [prazo] para trocar. Me conta o que não serviu que eu resolvo.”",
+      "bad_label": "Soa robô",
+      "good_label": "Soa gente"
+    },
+    {
+      "type": "compare",
+      "kicker": "Resposta 4",
+      "title": "Onde e *quando*?",
+      "bad": "“Consulte nosso horário de funcionamento.”",
+      "good": "“Abrimos de [dia] a [dia], das [hora] às [hora], na [rua]. Posso mandar a localização?”",
+      "bad_label": "Soa robô",
+      "good_label": "Soa gente"
+    },
+    {
+      "type": "compare",
+      "kicker": "Resposta 5",
+      "title": "“Vou *pensar*”",
+      "bad": "“Ok, aguardamos o seu retorno.”",
+      "good": "“Claro! Ficou alguma dúvida que eu possa tirar? Se quiser, deixo o pedido reservado até [dia].”",
+      "bad_label": "Soa robô",
+      "good_label": "Soa gente"
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt pronto",
+      "title": "Respostas no *seu tom*",
+      "text": "Atendo clientes de [tipo de negócio], em tom [simpático e direto], sem frases de call center.\n\nPergunta do cliente: [cole a pergunta].\nInformações reais: [prazo, política, horário, preço].\n\nEscreva a resposta em até [4] linhas, usando só essas informações. Se faltar algo, avise. Termine com o próximo passo.",
+      "note": "Prompt completo também na legenda."
+    },
+    {
+      "type": "cta",
+      "title": "Qual pergunta *mais se repete?*",
+      "sub": "Comenta aqui. E salve este post para montar o seu banco de respostas."
+    }
+  ],
+  "caption": "Cliente pergunta a mesma coisa muitas vezes por dia, e responder com frase de call center afasta. 💬\n\nO carrossel mostra 5 dúvidas comuns e como responder de forma humana:\n1️⃣ Prazo\n2️⃣ Desconto\n3️⃣ Troca\n4️⃣ Horário e endereço\n5️⃣ “Vou pensar”\n\nOs exemplos usam [campos entre colchetes]: troque pelas informações reais do seu negócio.\n\n👇 PROMPT para a IA escrever a resposta no seu tom:\n\nAtendo clientes de [tipo de negócio], em tom [simpático e direto], sem frases de call center.\n\nPergunta do cliente: [cole a pergunta].\nInformações reais: [prazo, política, horário, preço].\n\nEscreva a resposta em até [4] linhas, usando só essas informações. Se faltar algo, avise. Termine com o próximo passo.\n\n⚠️ A IA não conhece as regras do seu negócio. Confira prazos, valores e políticas antes de enviar qualquer resposta ao cliente.\n\n📌 Salve para montar o seu banco de respostas.\n💬 Qual pergunta mais se repete no seu atendimento?\n\n#empreendedorismo #atendimento #inteligenciaartificial #ia #prompts #pequenosnegocios #whatsapp",
+  "ai_generated": false
+}

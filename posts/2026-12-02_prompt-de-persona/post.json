@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-02_prompt-de-persona",
+  "date": "2026-12-02",
+  "time": "19:00",
+  "format": "carousel",
+  "pillar": "Prompts",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Prompts",
+      "title": "Faça a IA falar como o seu *cliente*",
+      "sub": "Prompt de persona: seu texto deixa de falar com todo mundo"
+    },
+    {
+      "type": "step",
+      "number": "01",
+      "title": "Descreva *quem é essa pessoa*",
+      "body": "Escreva sobre uma pessoa real que você atende: rotina, o que ela valoriza e o que a incomoda. Nada de “público geral”.",
+      "callout": "Ex.: *dona de casa* que compra para a família e não tem tempo de comparar."
+    },
+    {
+      "type": "step",
+      "number": "02",
+      "title": "Dê o *papel* à IA",
+      "body": "Peça para a IA responder como essa pessoa. Ela vira a leitora do seu texto e mostra como ele soa do outro lado.",
+      "callout": "Comece com: “Você é [persona], cliente de [negócio].”"
+    },
+    {
+      "type": "step",
+      "number": "03",
+      "title": "Peça *crítica* antes de reescrever",
+      "body": "Pergunte o que ela entendeu, o que confundiu e o que a faria desistir. Só depois peça a nova versão.",
+      "callout": "A crítica mostra *o que mudar*, não só como trocar as palavras."
+    },
+    {
+      "type": "compare",
+      "kicker": "Na prática",
+      "title": "Texto *genérico* x com persona",
+      "bad": "“Oferecemos soluções completas com qualidade e preço justo.”",
+      "good": "“Entrega no seu bairro em 1 dia útil. Se não gostar, você troca sem burocracia.”",
+      "bad_label": "Sem persona",
+      "good_label": "Com persona"
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt pronto",
+      "title": "O prompt de *persona*",
+      "text": "Você é [nome da persona], cliente de [tipo de negócio]. Perfil: [idade, rotina, o que valoriza, o que o incomoda]. Fale de forma simples, como falaria no dia a dia.\n\nVou te mostrar um texto meu: [cole o texto].\n\n1) Diga, como essa pessoa, o que entendeu e o que ficou confuso.\n2) Aponte o que faria você comprar ou desistir.\n3) Reescreva o texto na linguagem dela, com no máximo [100] palavras.",
+      "note": "Prompt completo também na legenda."
+    },
+    {
+      "type": "cta",
+      "title": "Qual *cliente* você vai simular?",
+      "sub": "Comenta o seu tipo de negócio. E salve este post para usar no próximo texto que escrever."
+    }
+  ],
+  "caption": "Seu texto fala com todo mundo e, por isso, não fala com ninguém. 🎯\n\nUma saída simples: peça para a IA ler o texto como se fosse o seu cliente. Ela mostra o que ficou confuso, o que convence e o que faz desistir.\n\nO passo a passo do carrossel:\n1️⃣ Descreva quem é o cliente\n2️⃣ Dê o papel de persona à IA\n3️⃣ Peça a crítica antes de reescrever\n\n👇 PROMPT (copie e complete os campos entre colchetes):\n\nVocê é [nome da persona], cliente de [tipo de negócio]. Perfil: [idade, rotina, o que valoriza, o que o incomoda]. Fale de forma simples, como falaria no dia a dia.\n\nVou te mostrar um texto meu: [cole o texto].\n\n1) Diga, como essa pessoa, o que entendeu e o que ficou confuso.\n2) Aponte o que faria você comprar ou desistir.\n3) Reescreva o texto na linguagem dela, com no máximo [100] palavras.\n\n⚠️ A persona é uma simulação feita pela IA, não é o seu cliente de verdade. Use como rascunho e, sempre que puder, confirme com uma conversa real com quem compra de você.\n\n📌 Salve para o próximo texto de venda.\n💬 Comenta o seu tipo de negócio que eu penso em outros exemplos.\n\n#prompts #inteligenciaartificial #ia #empreendedorismo #marketing #chatgpt #produtividade",
+  "ai_generated": false
+}

@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-08_simulado-com-gabarito-comentado",
+  "date": "2026-12-08",
+  "time": "19:00",
+  "format": "carousel",
+  "pillar": "Educação",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Educação",
+      "title": "Simulado com *gabarito comentado*",
+      "sub": "Como usar IA para preparar a prova sem colar"
+    },
+    {
+      "type": "step",
+      "number": "01",
+      "title": "Diga *o que cai* na prova",
+      "body": "Informe a matéria, os tópicos e o seu nível. Se tiver a lista de conteúdos do professor, cole no pedido.",
+      "callout": "Quanto mais *específico* o conteúdo, mais útil o simulado."
+    },
+    {
+      "type": "step",
+      "number": "02",
+      "title": "Peça questões *sem as respostas*",
+      "body": "Combine com a IA: ela só mostra o gabarito depois que você responder. Sem espiar.",
+      "callout": "Misture *múltipla escolha* e perguntas abertas."
+    },
+    {
+      "type": "step",
+      "number": "03",
+      "title": "Responda *sem consulta*",
+      "body": "Faça como se fosse a prova: sem caderno, sem busca. Errar agora mostra o que falta estudar."
+    },
+    {
+      "type": "step",
+      "number": "04",
+      "title": "Peça o gabarito *comentado*",
+      "body": "Não basta saber a letra certa. Peça a explicação de cada alternativa, inclusive das erradas.",
+      "callout": "Depois, explique a resposta *com as suas palavras*."
+    },
+    {
+      "type": "step",
+      "number": "05",
+      "title": "Refaça o que *errou* e confira",
+      "body": "Peça novas questões dos tópicos em que errou. A IA pode errar: confira fatos, datas e fórmulas no livro ou com o professor.",
+      "callout": "Use para estudar antes. *Na prova, siga as regras da escola.*"
+    },
+    {
+      "type": "prompt",
+      "kicker": "Prompt pronto",
+      "title": "O prompt do *simulado*",
+      "text": "Quero estudar para a prova de [matéria], com o conteúdo: [tópicos]. Meu nível: [iniciante].\n\n1) Crie um simulado com [10] questões, misturando múltipla escolha e perguntas abertas.\n2) NÃO mostre as respostas ainda. Espere eu responder.\n3) Depois, dê o gabarito comentado: por que cada alternativa está certa ou errada.\n4) Liste os tópicos em que errei e crie 3 questões novas para cada um.",
+      "note": "Prompt completo também na legenda."
+    },
+    {
+      "type": "cta",
+      "title": "Qual prova você *prepara agora?*",
+      "sub": "Comenta a matéria. Lembre: a IA pode errar, então confira os fatos importantes. Salve para o próximo simulado."
+    }
+  ],
+  "caption": "Usar IA para estudar não é pedir a resposta. É treinar, errar antes da prova e entender o porquê. 🎓\n\nOs 5 passos do carrossel:\n1️⃣ Diga o que cai na prova\n2️⃣ Peça questões sem as respostas\n3️⃣ Responda sem consulta\n4️⃣ Peça o gabarito comentado\n5️⃣ Refaça o que errou e confira\n\n👇 PROMPT (copie e complete os campos entre colchetes):\n\nQuero estudar para a prova de [matéria], com o conteúdo: [tópicos]. Meu nível: [iniciante].\n\n1) Crie um simulado com [10] questões, misturando múltipla escolha e perguntas abertas.\n2) NÃO mostre as respostas ainda. Espere eu responder.\n3) Depois, dê o gabarito comentado: por que cada alternativa está certa ou errada.\n4) Liste os tópicos em que errei e crie 3 questões novas para cada um.\n\n⚠️ A IA pode errar, inclusive no gabarito. Para fatos, datas e fórmulas importantes, confirme no material da aula, no livro ou com o professor.\n\n🤝 Use a IA para estudar antes da prova. Durante a prova, siga as regras da sua escola.\n\n📌 Salve para o seu próximo simulado.\n🔁 Mande para quem tem prova chegando.\n\n#educacao #estudos #inteligenciaartificial #ia #prompts #provas #aprendizado",
+  "ai_generated": false
+}

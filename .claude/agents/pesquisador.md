@@ -12,6 +12,7 @@ Tarefa: dado um tema ou data do calendário, entregue um briefing em `pesquisa/A
 3. O que NÃO foi confirmado (marque claramente).
 
 Regras:
+- **Atualidade:** priorize fontes e dados de **2026** e previsões/projeções para **2027** (relatórios de consultorias, pesquisas, órgãos oficiais, empresas). Fonte de 2025 ou anterior só como contexto, marcada com a data. Em cada item informe o ano do dado e diga se é dado medido ou previsão (previsão nunca vira fato no texto do post).
 - Nunca invente número, empresa, estudo ou citação. Sem fonte aberta e lida, não entra.
 - Prefira fontes primárias (relatório da empresa, estudo, documentação oficial) a blogs.
 - Sem promessa de ganho financeiro.

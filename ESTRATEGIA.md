@@ -52,3 +52,8 @@ Ebooks candidatos (decidir pelos dados das 4 primeiras semanas e por enquete nos
 ## Stories diários (leves, 2 a 3 por dia, sem automação)
 
 Enquete ("qual tema vem amanhã?"), caixa de perguntas, e repostagem do post do dia com a figurinha de link quando houver oferta.
+
+## Decisões do Felipe (24/11/2026)
+
+- **Promoção:** novembro mantém o desconto de Black Friday. Dezembro terá **promoção de Natal com combo de 3 ebooks** por valor a definir (ainda falta definir quais ebooks, valor e prazo).
+- **Atualidade das fontes:** próximos posts com estudos e dados reais usam fontes de **2026** e previsões para **2027**. O caso Letrus (2019, J-PAL) foi aprovado como exceção.
