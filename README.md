@@ -69,3 +69,14 @@ Se você usar o app da Business Manager com **token de usuário do sistema** (co
 ## Subagentes
 
 `.claude/agents/` tem `pesquisador`, `produtor` e `revisor`. Abra a pasta no Claude Code e peça "produza a semana de DD/MM": o Claude orquestra os três.
+
+## Resposta automática por DM (Cloudflare Worker)
+
+Quem comentar a palavra-chave (ex.: GUIA) num post de oferta recebe o link por mensagem. Código em `worker/worker.js`, lista de posts em `dm.json`.
+
+1. Cloudflare > Workers & Pages > Create > Hello World, nome `felipe-dm`. Edit code, cole `worker/worker.js` e Deploy.
+2. Settings > Variables and Secrets. **Secrets:** `IG_ACCESS_TOKEN` (token com permissões de comentários e mensagens), `APP_SECRET` (App settings > Basic), `VERIFY_TOKEN` (palavra sua), `ADMIN_KEY` (outra palavra sua, diferente). **Text:** `IG_USER_ID` = `17841438314779496`, `DATA_URL` = `https://raw.githubusercontent.com/Leal2508/Insta/main`, `DRY_RUN` = `1`.
+3. Painel do app (RedeSocial) > Instagram > Webhooks: URL `https://SEU-WORKER.workers.dev/webhook` e o mesmo `VERIFY_TOKEN`. Verifique e assine o campo `comments`.
+4. Abra `https://SEU-WORKER.workers.dev/admin/subscribe?key=SUA_ADMIN_KEY` e depois `/admin/status?key=...`.
+5. Teste com outra conta (não a `felipeleal_ia`): comente "guia" no post de 27/11. Em Observability > Logs deve aparecer o post reconhecido. Se estiver certo, apague `DRY_RUN`.
+6. Token: o atual foi criado para publicar. Gere um novo do usuário do sistema incluindo `instagram_manage_comments` e `instagram_manage_messages` e troque o secret `IG_ACCESS_TOKEN` na Cloudflare (e no GitHub, para manter a publicação).

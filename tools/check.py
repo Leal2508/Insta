@@ -84,6 +84,18 @@ def main():
                         warn(pid, f"{x.name} tem {im.size[0]}x{im.size[1]} (esperado 1080x1350)")
             except Exception as e:
                 err(pid, f"{x.name} ilegível: {e}")
+    # dm.json (usado pelo Worker de resposta por DM) precisa refletir os posts com campo "dm"
+    want = set()
+    for f in files:
+        try:
+            if json.loads(f.read_text(encoding="utf-8")).get("dm"):
+                want.add(f.parent.name)
+        except Exception:
+            pass
+    dmf = ROOT / "dm.json"
+    have = set(json.loads(dmf.read_text(encoding="utf-8"))) if dmf.exists() else set()
+    if want != have:
+        err("dm.json", "desatualizado: rode python tools/build_dm.py")
     for w in warnings:
         print("AVISO:", w)
     for e in errors:

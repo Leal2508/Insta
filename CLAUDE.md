@@ -50,3 +50,11 @@ Para "produza a semana de DD/MM", atue como orquestrador:
 2. `produtor` para criar e renderizar os posts, um por vez ou em paralelo.
 3. `revisor` em todos os posts. Só dê a semana por pronta quando ele aprovar; devolva ao produtor o que ele pedir para corrigir.
 4. Resuma ao Felipe o que ficou pronto e o que depende dele (gravar reel, aprovar caso). Sem `git push` sem pedido.
+
+## Resposta automática por DM (comentário com palavra-chave)
+
+- O Worker da Cloudflare (`worker/worker.js`) responde por DM com o link a quem comenta uma palavra-chave. **Só posts com o campo `dm` no `post.json` respondem** (isso evita mandar oferta em post que não é de oferta). Esses posts contam na regra de no máximo 1 oferta a cada 5 posts.
+- Formato: `"dm": {"link": "https://...", "name": "Nome do material", "keywords": ["guia","quero"]}` (`message` é opcional e aceita `{link}`).
+- Em post com `dm`, a legenda deve dizer a palavra: "Comente GUIA que eu te envio o link por mensagem."
+- Depois de criar ou mudar um `dm`, rode `python tools/build_dm.py` (gera `dm.json`) e `node tools/worker_test.mjs`. O `check.py` falha se o `dm.json` estiver desatualizado.
+- Nunca grave token, `APP_SECRET`, `VERIFY_TOKEN` ou `ADMIN_KEY` em arquivo. Eles ficam nos Secrets da Cloudflare.
